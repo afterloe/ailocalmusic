@@ -1,0 +1,6 @@
+[submodule "harmony"]
+	path = harmony
+	url = https://github.com/afterloe/ailocalmusic-harmony.git
+[submodule "desktop"]
+	path = desktop
+	url = https://github.com/afterloe/ailocalmusic-desktop.git
