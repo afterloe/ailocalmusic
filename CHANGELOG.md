@@ -10,7 +10,7 @@
 |---|---|---|
 | Windows x64 | `AILocalMusic_1.0.5_x64-setup.exe` | 安装版（NSIS 安装包） |
 | Windows x64 | `AILocalMusic-1.0.5-windows-x64.exe` / `AILocalMusic-1.0.5-windows-x64-portable.zip` | 便携版（需要 WebView2，免安装） |
-| HarmonyOS | `AI本地音乐播放器-1.0.5-release-signed.hap` | 发布签名 HAP（API 24+） |
+| HarmonyOS | `AI本地音乐播放器-1.0.6-release-signed.hap` | 发布签名 HAP（API 24+，v1.0.6 含 v1.0.5 之后全部改动） |
 
 ### 桌面端（ailocalmusic-desktop v1.0.5）
 
@@ -20,7 +20,7 @@
 - **文案清理**：去掉推荐页、个性化弹窗、外部导入弹窗与模型设置中的技术化说明小字。
 - **数据库**：升级至 user_version 2，新增 `token_usage` 明细表（保留 30 天），旧数据不受影响。
 
-### HarmonyOS 端（ailocalmusic-harmony v1.0.5）
+### HarmonyOS 端（ailocalmusic-harmony v1.0.6）
 
 - **播放页**：音浪改为环形音柱可视化；移除未实现的「系统」音效预设并调整增益；消除连续播放随机卡顿，限制长中断后的自动续播。
 - **灵动岛 / 播控**：修复切歌后歌名不刷新与旧歌名问题；封面改为 PixelMap 上报，切歌时歌名与封面一并刷新。
